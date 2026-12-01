@@ -21,8 +21,8 @@ race:
 dependency-check:
 	@test "$$($(GO) list -m -f '{{if eq .Path "m31labs.dev/gosx"}}{{.Version}}{{end}}' all)" = "v0.31.5"
 	@test "$$($(GO) list -m -f '{{if eq .Path "m31labs.dev/gosx/editor"}}{{.Version}}{{end}}' all)" = "v0.19.10"
-	@test "$$($(GO) list -m -f '{{if eq .Path "github.com/odvcencio/gotreesitter"}}{{.Version}}{{end}}' all)" = "v0.36.1-0.20260714033649-d6d2b55978ef"
-	@cd nodeagent && version=$$($(GO) list -m -f '{{if eq .Path "github.com/odvcencio/gotreesitter"}}{{.Version}}{{end}}' all); test "$$version" = "v0.35.0"
+	@test "$$($(GO) list -m -f '{{if eq .Path "github.com/odvcencio/gotreesitter"}}{{.Version}}{{end}}' all)" = "v0.59.0"
+	@cd nodeagent && version=$$($(GO) list -m -f '{{if eq .Path "github.com/odvcencio/gotreesitter"}}{{.Version}}{{end}}' all); test "$$version" = "v0.59.0"
 
 module-boundary-check:
 	@bad=$$(cd nodeagent && $(GO) list -deps ./... | grep -E '^(m31labs.dev/gosx($$|/)|k8s.io/)' || true); \
