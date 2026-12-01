@@ -12,5 +12,5 @@ require (
 require (
 	github.com/BurntSushi/toml v1.6.0 // indirect
 	github.com/odvcencio/arbiter v1.6.0 // indirect
-	github.com/odvcencio/gotreesitter v0.35.0 // indirect
+	github.com/odvcencio/gotreesitter v0.59.0 // indirect
 )

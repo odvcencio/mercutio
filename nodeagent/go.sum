@@ -22,8 +22,8 @@ github.com/mdlayher/socket v0.5.1 h1:VZaqt6RkGkt2OE9l3GcC6nZkqD3xKeQLyfleW/uBcos
 github.com/mdlayher/socket v0.5.1/go.mod h1:TjPLHI1UgwEv5J1B5q0zTZq12A/6H7nKmtTanQE37IQ=
 github.com/odvcencio/arbiter v1.6.0 h1:UrJkRQ2lSp0yr3dsUWjOlOAHl8VkHHG+nBnHXsbl4fE=
 github.com/odvcencio/arbiter v1.6.0/go.mod h1:wQVPJ+PgKzxB0w3RgAbFJemDhkPjTdl3uGlSHOt0ztI=
-github.com/odvcencio/gotreesitter v0.35.0 h1:vRJDI2P/4sYqfPL+tniq1Coc0Vr6FAAQc3bdcVJHnXI=
-github.com/odvcencio/gotreesitter v0.35.0/go.mod h1:hBVkghd0paaYAVwd2087vfwdeU984bQbMo9LvpE0moo=
+github.com/odvcencio/gotreesitter v0.59.0 h1:dV+ToYtz58Kn6jnVko71TvwQeWPVIL9qnup2zA9axbU=
+github.com/odvcencio/gotreesitter v0.59.0/go.mod h1:hBVkghd0paaYAVwd2087vfwdeU984bQbMo9LvpE0moo=
 github.com/rogpeppe/go-internal v1.12.0 h1:exVL4IDcn6na9z1rAb56Vxr+CgyK3nn3O+epU5NdKM8=
 github.com/rogpeppe/go-internal v1.12.0/go.mod h1:E+RYuTGaKKdloAfM02xzb0FW3Paa99yedzYV+kq4uf4=
 golang.org/x/net v0.51.0 h1:94R/GTO7mt3/4wIKpcR5gkGmRLOuE/2hNGeWq/GBIFo=
@@ -42,11 +42,5 @@ google.golang.org/protobuf v1.36.11 h1:fV6ZwhNocDyBLK0dj+fg8ektcVegBBuEolpbTQyBN
 google.golang.org/protobuf v1.36.11/go.mod h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco=
 m31labs.dev/continuum v0.0.0-20260713211228-a1a913208f0c h1:uVS7fY/HBBWiuMs3vYVFnyMcE+VVZkfYRWkoWG49La8=
 m31labs.dev/continuum v0.0.0-20260713211228-a1a913208f0c/go.mod h1:gzlWJ7Zx5Z4CYj3kYbbXPD5BKDH39gUbpxNFNIGz2C4=
-m31labs.dev/horizon v0.4.1-0.20260714060137-ec6fed43c7d8 h1:KL+yc2Wh244GtIRErX5YR5Qqr/XuAiIjYWjaMNHNigI=
-m31labs.dev/horizon v0.4.1-0.20260714060137-ec6fed43c7d8/go.mod h1:OU3kizRo16gTDgUMG61HkXTZI39ankCbwheQQXtxyhc=
-m31labs.dev/horizon v0.4.1-0.20260714063934-0af93fb0c3bc h1:26FsZ/47hfqoc1PLaBxvgy4AnTgROYkk1xvMmzxDMTA=
-m31labs.dev/horizon v0.4.1-0.20260714063934-0af93fb0c3bc/go.mod h1:OU3kizRo16gTDgUMG61HkXTZI39ankCbwheQQXtxyhc=
-m31labs.dev/horizon v0.4.1-0.20260714064121-0d14fa9d61b9 h1:dV52MjRqYU2Bk5SQevZ1tupVAUUeY5m+Uok9pO25JNI=
-m31labs.dev/horizon v0.4.1-0.20260714064121-0d14fa9d61b9/go.mod h1:OU3kizRo16gTDgUMG61HkXTZI39ankCbwheQQXtxyhc=
 m31labs.dev/horizon v0.4.1-0.20260714071907-36aa76e9d023 h1:LX6UU1q3+AK9d/+ZMAu3zYvnPgygeELqusRusLQq1s4=
 m31labs.dev/horizon v0.4.1-0.20260714071907-36aa76e9d023/go.mod h1:OU3kizRo16gTDgUMG61HkXTZI39ankCbwheQQXtxyhc=

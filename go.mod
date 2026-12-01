@@ -9,7 +9,7 @@ require (
 	github.com/chromedp/chromedp v0.15.1
 	github.com/fsnotify/fsnotify v1.9.0
 	github.com/gorilla/websocket v1.5.3
-	github.com/odvcencio/gotreesitter v0.36.1-0.20260714033649-d6d2b55978ef
+	github.com/odvcencio/gotreesitter v0.59.0
 	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2
 	gopkg.in/yaml.v3 v3.0.1
 	k8s.io/api v0.30.3
